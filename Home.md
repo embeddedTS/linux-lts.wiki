@@ -13,7 +13,7 @@ See your device's respective [product manual](https://docs.embeddedts.com/) for 
 | [TS-4100](https://www.embeddedts.com/products/TS-4100) | :heavy_check_mark: | :heavy_check_mark: |
 | [TS-4900](https://www.embeddedts.com/products/TS-4900) | :heavy_check_mark:<sup>1</sup> | :heavy_check_mark: |
 | [TS-7100-Z](https://www.embeddedts.com/products/TS-7100-Z) | :heavy_check_mark:<sup>2</sup> | :heavy_check_mark: |
-| [TS-7180](https://www.embeddedts.com/products/TS-7180) | :heavy_check_mark: | :x: |
+| [TS-7180](https://www.embeddedts.com/products/TS-7180) | :heavy_check_mark:<sup>2</sup> | :heavy_check_mark: <sup>3</sup>|
 | [TS-7250-V3](https://www.embeddedts.com/products/TS-7250-V3) | :heavy_check_mark: | :heavy_check_mark: |
 | [TS-7400-V2](https://www.embeddedts.com/products/TS-7400-V2) | :heavy_check_mark: | :heavy_check_mark: |
 | [TS-7553-V2](https://www.embeddedts.com/products/TS-7553-V2) | :heavy_check_mark: | :heavy_check_mark: |
@@ -29,4 +29,5 @@ See your device's respective [product manual](https://docs.embeddedts.com/) for 
 | [TS-TPC-8950-4900](https://www.embeddedts.com/products/TS-TPC-8950-4900) | :heavy_check_mark: | :heavy_check_mark: |
 
 1: Supported by upstream device-tree, may not support all features.<br>
-2: Engineering sampling and pre-production units.
+2: Engineering sampling and pre-production units.<br>
+3: Debian 12 (bookworm) support is coming soon via [distro-seed](https://github.com/embeddedTS/distro-seed).
