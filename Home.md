@@ -8,7 +8,7 @@ See your device's respective [product manual](https://docs.embeddedts.com/) for 
 
 ## Platforms currently supported by this repository
 
-|Platform|linux-4.9.y|linux-5.10.y|linux-6.6.y|linux-6.18.y|
+|Platform|linux-4.9.y<sup>3</sup>|linux-5.10.y|linux-6.6.y|linux-6.18.y|
 |--------|-----------|------------|-----------|------------|
 | [TS-4100](https://www.embeddedts.com/products/TS-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [TS-4900](https://www.embeddedts.com/products/TS-4900) | :heavy_check_mark:<sup>1</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -29,3 +29,4 @@ See your device's respective [product manual](https://docs.embeddedts.com/) for 
 
 1: Supported by upstream device-tree, may not support all features. Our official support for TS-4900 platforms with a 4.9 kernel is available here: https://github.com/embeddedTS/linux-tsimx/<br>
 2: Our official support for this platform with a 4.9 kernel is available here: https://github.com/embeddedTS/linux-tsimx/<br>
+3: This kernel release is EOL upstream; we will continue to support our devices in this branch with bug fixes but we recommend moving to a newer and currently supported LTS release. See the current Linux kernel releases: https://www.kernel.org/category/releases.html
