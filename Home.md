@@ -8,25 +8,24 @@ See your device's respective [product manual](https://docs.embeddedts.com/) for 
 
 ## Platforms currently supported by this repository
 
-|Platform|linux-4.9.y|linux-5.10.y|linux-6.6.y|linux-6.12.y|
+|Platform|linux-4.9.y|linux-5.10.y|linux-6.6.y|linux-6.18.y|
 |--------|-----------|------------|-----------|------------|
-| [TS-4100](https://www.embeddedts.com/products/TS-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-4900](https://www.embeddedts.com/products/TS-4900) | :heavy_check_mark:<sup>1</sup> | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7100-Z](https://www.embeddedts.com/products/TS-7100-Z) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7180](https://www.embeddedts.com/products/TS-7180) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7250-V3](https://www.embeddedts.com/products/TS-7250-V3) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7400-V2](https://www.embeddedts.com/products/TS-7400-V2) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7553-V2](https://www.embeddedts.com/products/TS-7553-V2) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7670](https://www.embeddedts.com/products/TS-7670) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7680](https://www.embeddedts.com/products/TS-7680) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7800-V2](https://www.embeddedts.com/products/TS-7800-V2) | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7840](https://www.embeddedts.com/products/TS-7840) | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-7970](https://www.embeddedts.com/products/TS-7970) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-8551-4100](https://www.embeddedts.com/products/TS-8551-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-8820-4100](https://www.embeddedts.com/products/TS-8820-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-TPC-7990](https://www.embeddedts.com/products/TS-TPC-7990) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-TPC-8390-4900](https://www.embeddedts.com/products/TS-TPC-8390-4900) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| [TS-TPC-8950-4900](https://www.embeddedts.com/products/TS-TPC-8950-4900) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| [TS-4100](https://www.embeddedts.com/products/TS-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-4900](https://www.embeddedts.com/products/TS-4900) | :heavy_check_mark:<sup>1</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7100-Z](https://www.embeddedts.com/products/TS-7100-Z) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7180](https://www.embeddedts.com/products/TS-7180) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7250-V3](https://www.embeddedts.com/products/TS-7250-V3) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7400-V2](https://www.embeddedts.com/products/TS-7400-V2) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7553-V2](https://www.embeddedts.com/products/TS-7553-V2) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7670](https://www.embeddedts.com/products/TS-7670) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7680](https://www.embeddedts.com/products/TS-7680) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7800-V2](https://www.embeddedts.com/products/TS-7800-V2) | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-7970](https://www.embeddedts.com/products/TS-7970) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-8551-4100](https://www.embeddedts.com/products/TS-8551-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-8820-4100](https://www.embeddedts.com/products/TS-8820-4100) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-TPC-7990](https://www.embeddedts.com/products/TS-TPC-7990) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-TPC-8390-4900](https://www.embeddedts.com/products/TS-TPC-8390-4900) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [TS-TPC-8950-4900](https://www.embeddedts.com/products/TS-TPC-8950-4900) | :x:<sup>2</sup> | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 1: Supported by upstream device-tree, may not support all features. Our official support for TS-4900 platforms with a 4.9 kernel is available here: https://github.com/embeddedTS/linux-tsimx/<br>
 2: Our official support for this platform with a 4.9 kernel is available here: https://github.com/embeddedTS/linux-tsimx/<br>
